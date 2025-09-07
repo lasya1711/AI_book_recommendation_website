@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+bcrypt
+jwt
+requests
+psycopg2-binary
+tensorflow
+nltk
